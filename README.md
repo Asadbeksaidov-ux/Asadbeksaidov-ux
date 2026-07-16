@@ -49,7 +49,7 @@
 
 ### 📬 Connect with Me
 
-- 🌐 **My Portfolio:** (Tez kunda manzili kiritiladi)
+- 🌐 **My Portfolio:** ([website(https://cortexdev.vercel.app/))
 - ✈️ **Telegram:** [@Asadbek_Saidoov](https://t.me/Asadbek_Saidoov)
 - 📧 **Email:** [saidovasadbekbrawler@gmail.com](saidovasadbekbrawler@gmail.com)
 - 📍 **Location:** Khiva, Uzbekistan
